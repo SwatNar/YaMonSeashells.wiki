@@ -1,6 +1,6 @@
-Welcome to the YaMonSeashells wiki!
+Welcome to the YaMonSeashells wiki!  
 
-This is where planning occurs for a my procedurally generated puzzle-shooter.
+This is where planning occurs for a my procedurally generated puzzle-shooter.  
 
 Features:
 -Bubble-matching shooter, shooting zombies on hangliders. 
